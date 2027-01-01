@@ -35,7 +35,7 @@ python -m pip install -r requirements.txt
 
 ### 2. Create the database
 
-Run `database.sql` in your MySQL client. This creates the `employee` database and the `empDetails` table.
+Run [database.sql](https://github.com/matevz-jazbec/python-employee-crud-gui/blob/main/database.sql) in your MySQL client. This creates the `employee` database and the `empDetails` table.
 
 ### 3. Configure the database connection
 
@@ -52,7 +52,7 @@ Replace `your_user` and `your_password` with your MySQL username and password.
 
 ### 4. Run the application
 
-From the project directory, run the application with the same virtual environment active.
+From the project directory, run [employee_crud_app.py](https://github.com/matevz-jazbec/python-employee-crud-gui/blob/main/employee_crud_app.py) with the same virtual environment active.
 
 ```bash
 python employee_crud_app.py
