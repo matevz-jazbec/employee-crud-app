@@ -1,7 +1,7 @@
-CREATE DATABASE IF NOT EXISTS employee;
+CREATE DATABASE employee;
 USE employee;
 
-CREATE TABLE IF NOT EXISTS empDetails (
+CREATE TABLE empDetails (
     empID INT PRIMARY KEY,
     empName VARCHAR(50),
     empDept VARCHAR(50)
