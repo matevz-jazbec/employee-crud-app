@@ -13,12 +13,12 @@ A Python desktop application for managing employee records. The goal of this per
 - **Data display.** The application uses query results to populate the form and refresh the employee list automatically.
 - **Credential management.** A local `.env` file keeps database connection settings separate from the source code.
 
-## Prerequisites
+## Requirements
 
 - Python 3 with Tkinter
 - MySQL Server with a user account that has permission to create databases and tables
 
-## Installing and running the application
+## Running the application
 
 ### 1. Install the Python packages
 
